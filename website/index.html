@@ -1,0 +1,718 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jakeer Paintings — We Paint Your Dreams | Piduguralla</title>
+  <meta name="description" content="Jakeer Paintings in Lenin Nagar, Piduguralla — 12+ Years Experience, 150+ Houses Completed, 35+ Active Skilled Workers. Asian Paints, Berger & Birla Opus. Free Site Visit & Quotation." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --emerald: #18382B;
+      --emerald-light: #D0E8DC;
+      --terracotta: #B8532B;
+      --gold: #A97B2C;
+      --gold-soft: #F5E6C4;
+      --alabaster: #FAF7F2;
+      --linen: #F3EDE3;
+      --sand: #EAE2D4;
+      --border: #D9CFC0;
+      --ink: #1D1B18;
+      --muted: #5F584D;
+      --whatsapp: #1E8E4E;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+      background: var(--alabaster);
+      color: var(--ink);
+      line-height: 1.55;
+    }
+    h1, h2, h3, .serif { font-family: 'Playfair Display', Georgia, serif; }
+    img { display: block; max-width: 100%; }
+    a { color: inherit; text-decoration: none; }
+
+    .container { max-width: 1120px; margin: 0 auto; padding: 0 20px; }
+
+    /* Top Nav */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: rgba(250, 247, 242, 0.94);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border);
+    }
+    .nav-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding: 12px 0;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .brand img {
+      width: 48px;
+      height: 48px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 1.5px solid var(--gold);
+    }
+    .brand-title { font-weight: 700; font-size: 1.15rem; color: var(--emerald); }
+    .brand-sub { font-size: 0.78rem; color: var(--muted); }
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 22px;
+      font-size: 0.92rem;
+      font-weight: 600;
+    }
+    .nav-links a:hover { color: var(--terracotta); }
+    .nav-cta {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--whatsapp);
+      color: #fff;
+      padding: 10px 16px;
+      border-radius: 999px;
+      font-weight: 600;
+      font-size: 0.9rem;
+    }
+    @media (max-width: 780px) {
+      .nav-links { display: none; }
+    }
+
+    /* Hero */
+    .hero { padding: 32px 0 40px; }
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 28px;
+      align-items: center;
+    }
+    @media (max-width: 860px) {
+      .hero-grid { grid-template-columns: 1fr; }
+    }
+    .pill {
+      display: inline-block;
+      background: var(--gold-soft);
+      color: #312104;
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-size: 0.8rem;
+      font-weight: 700;
+      margin-bottom: 14px;
+    }
+    .hero h1 {
+      font-size: clamp(2rem, 4.2vw, 3.2rem);
+      line-height: 1.12;
+      color: var(--emerald);
+      margin-bottom: 14px;
+    }
+    .hero p {
+      color: var(--muted);
+      font-size: 1.04rem;
+      margin-bottom: 22px;
+      max-width: 54ch;
+    }
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 26px;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 13px 22px;
+      border-radius: 14px;
+      font-weight: 600;
+      font-size: 0.96rem;
+      border: none;
+      cursor: pointer;
+    }
+    .btn-primary { background: var(--terracotta); color: #fff; }
+    .btn-whatsapp { background: var(--whatsapp); color: #fff; }
+    .btn-outline {
+      background: transparent;
+      border: 1.5px solid var(--emerald);
+      color: var(--emerald);
+    }
+    .stats-row {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 12px;
+    }
+    .stat-card {
+      background: var(--linen);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 14px;
+      text-align: center;
+    }
+    .stat-value {
+      font-size: 1.25rem;
+      font-weight: 700;
+      color: var(--emerald);
+    }
+    .stat-label {
+      font-size: 0.78rem;
+      color: var(--muted);
+      font-weight: 600;
+    }
+    .hero-photo {
+      position: relative;
+      border-radius: 26px;
+      overflow: hidden;
+      border: 1px solid var(--border);
+      box-shadow: 0 20px 45px rgba(24, 56, 43, 0.14);
+      aspect-ratio: 4 / 3;
+    }
+    .hero-photo img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+    .hero-photo-caption {
+      position: absolute;
+      inset: auto 14px 14px 14px;
+      background: rgba(16, 33, 25, 0.86);
+      color: #fff;
+      padding: 12px 16px;
+      border-radius: 14px;
+      font-size: 0.86rem;
+    }
+
+    /* Sections */
+    section { padding: 48px 0; }
+    .eyebrow {
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      font-size: 0.75rem;
+      font-weight: 700;
+      color: var(--terracotta);
+      margin-bottom: 4px;
+    }
+    .section-title {
+      font-size: clamp(1.6rem, 3vw, 2.2rem);
+      color: var(--emerald);
+      margin-bottom: 22px;
+    }
+
+    /* Gallery */
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+      gap: 16px;
+    }
+    .gallery-card {
+      background: var(--linen);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      overflow: hidden;
+      cursor: pointer;
+      transition: transform 0.2s ease;
+    }
+    .gallery-card:hover { transform: translateY(-3px); }
+    .gallery-card img {
+      width: 100%;
+      height: 210px;
+      object-fit: cover;
+    }
+    .gallery-meta { padding: 14px; }
+    .gallery-cat {
+      font-size: 0.72rem;
+      font-weight: 700;
+      color: var(--terracotta);
+      text-transform: uppercase;
+    }
+    .gallery-name { font-weight: 700; font-size: 0.98rem; margin-top: 2px; }
+    .gallery-finish { font-size: 0.82rem; color: var(--muted); }
+
+    /* Shade Studio + Estimator */
+    .two-col {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 22px;
+    }
+    @media (max-width: 820px) {
+      .two-col { grid-template-columns: 1fr; }
+    }
+    .card {
+      background: var(--linen);
+      border: 1px solid var(--border);
+      border-radius: 22px;
+      padding: 22px;
+    }
+    .wall-preview {
+      height: 150px;
+      border-radius: 16px;
+      padding: 18px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: background 0.3s ease;
+      margin-bottom: 16px;
+    }
+    .swatch-row {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-bottom: 16px;
+    }
+    .swatch-btn {
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      border: 2px solid rgba(0, 0, 0, 0.15);
+      cursor: pointer;
+    }
+    .swatch-btn.active { outline: 3px solid var(--emerald); outline-offset: 2px; }
+
+    /* Services & Brands */
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
+      gap: 18px;
+    }
+    .service-card {
+      background: var(--linen);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+    }
+    .service-card img { width: 100%; height: 175px; object-fit: cover; }
+    .service-body { padding: 18px; flex: 1; display: flex; flex-direction: column; gap: 8px; }
+    .brands-strip {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 12px;
+    }
+    .brand-chip {
+      background: #fff;
+      border: 1px solid var(--border);
+      padding: 8px 14px;
+      border-radius: 999px;
+      font-weight: 600;
+      font-size: 0.88rem;
+    }
+
+    /* Quote Form */
+    .form-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 14px;
+    }
+    @media (max-width: 640px) { .form-grid { grid-template-columns: 1fr; } }
+    label {
+      display: block;
+      font-size: 0.82rem;
+      font-weight: 600;
+      margin-bottom: 6px;
+      color: var(--emerald);
+    }
+    input, select, textarea {
+      width: 100%;
+      padding: 12px 14px;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+      background: #fff;
+      font-family: inherit;
+      font-size: 0.95rem;
+    }
+    .full { grid-column: 1 / -1; }
+
+    footer {
+      background: var(--emerald);
+      color: #fff;
+      padding: 36px 0;
+      margin-top: 32px;
+    }
+    .footer-grid {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 18px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav-bar">
+      <a href="#" class="brand">
+        <img src="images/logo.jpg" alt="JS Jakeer Painting Logo" />
+        <div>
+          <div class="brand-title">Jakeer Paintings</div>
+          <div class="brand-sub">Lenin Nagar, Piduguralla · We Paint Your Dreams</div>
+        </div>
+      </a>
+      <nav class="nav-links">
+        <a href="#gallery">Photos</a>
+        <a href="#services">Services</a>
+        <a href="#estimator">Estimate</a>
+        <a href="#quote">Free Visit</a>
+      </nav>
+      <a class="nav-cta" href="https://wa.me/918179516340?text=Hello%20Jakeer%20Paintings%2C%20I%20would%20like%20a%20Free%20Site%20Visit%20%26%20Quotation." target="_blank" rel="noopener">
+        WhatsApp: 8179516340
+      </a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="pill">Free Site Visit &amp; Quotation · Piduguralla</span>
+          <h1>Walls Finished With 12+ Years of Mastery</h1>
+          <p>
+            Trusted residential &amp; commercial painters in <strong>Lenin Nagar, Piduguralla</strong>.
+            Over <strong>150+ houses completed</strong> by our crew of <strong>35+ active experienced workers</strong> using Asian Paints, Berger &amp; Birla Opus.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#quote">Book Free Site Visit</a>
+            <a class="btn btn-whatsapp" href="https://wa.me/918179516340?text=Hello%20Jakeer%20Paintings%2C%20please%20share%20a%20Free%20Site%20Visit%20and%20Quotation." target="_blank" rel="noopener">
+              WhatsApp Now
+            </a>
+            <!-- EDIT: Replace phone number below -->
+            <a class="btn btn-outline" href="tel:+918179516340">Call +91 81795 16340</a>
+          </div>
+          <div class="stats-row">
+            <div class="stat-card">
+              <div class="stat-value">12+ Years</div>
+              <div class="stat-label">Experience</div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-value">150+ Houses</div>
+              <div class="stat-label">Successfully Completed</div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-value">35+ Workers</div>
+              <div class="stat-label">Active &amp; Experienced</div>
+            </div>
+          </div>
+        </div>
+        <div class="hero-photo">
+          <img src="images/modern-home.jpg" alt="Completed modern home painting project by Jakeer Paintings" />
+          <div class="hero-photo-caption">
+            <strong>Piduguralla Completed Project</strong> · Cream, Slate &amp; Brick-Tone Exterior Finish
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="gallery">
+      <div class="container">
+        <div class="eyebrow">Completed Projects &amp; Textures</div>
+        <h2 class="section-title">Work Photo Gallery</h2>
+        <div class="gallery-grid">
+          <div class="gallery-card">
+            <img src="images/modern-home.jpg" alt="Modern Cream and Slate Villa" />
+            <div class="gallery-meta">
+              <div class="gallery-cat">Exterior Project</div>
+              <div class="gallery-name">Modern Cream, Slate &amp; Brick Villa</div>
+              <div class="gallery-finish">Apex Ultima Weatherproof</div>
+            </div>
+          </div>
+          <div class="gallery-card">
+            <img src="images/apartment-peach.jpg" alt="Peach and Charcoal 4-Story Building" />
+            <div class="gallery-meta">
+              <div class="gallery-cat">Commercial &amp; Apt</div>
+              <div class="gallery-name">Peach &amp; Charcoal 4-Story Building</div>
+              <div class="gallery-finish">Berger WeatherCoat</div>
+            </div>
+          </div>
+          <div class="gallery-card">
+            <img src="images/sage-building.jpg" alt="Sage and Yellow Stencil Elevation" />
+            <div class="gallery-meta">
+              <div class="gallery-cat">Exterior &amp; Stencil</div>
+              <div class="gallery-name">Sage, Yellow &amp; Stencil Elevation</div>
+              <div class="gallery-finish">Asian Paints Exterior + Art</div>
+            </div>
+          </div>
+          <div class="gallery-card">
+            <img src="images/brown-gold-home.jpg" alt="Textured Brown and Gold Home" />
+            <div class="gallery-meta">
+              <div class="gallery-cat">Exterior Texture</div>
+              <div class="gallery-name">Textured Brown &amp; Gold Trim Home</div>
+              <div class="gallery-finish">Birla Opus &amp; Gate Enamel</div>
+            </div>
+          </div>
+          <div class="gallery-card">
+            <img src="images/wooden-ceiling.jpg" alt="Curved Teakwood Ceiling Polish" />
+            <div class="gallery-meta">
+              <div class="gallery-cat">Wood Polish</div>
+              <div class="gallery-name">Curved Teakwood Ceiling Polish</div>
+              <div class="gallery-finish">WoodTech Gloss PU</div>
+            </div>
+          </div>
+          <div class="gallery-card">
+            <img src="images/texture-teal.jpg" alt="Teal Metallic Floral Roller Art" />
+            <div class="gallery-meta">
+              <div class="gallery-cat">Royal Texture</div>
+              <div class="gallery-name">Teal Metallic Floral Roller Art</div>
+              <div class="gallery-finish">Royale Play Metallic</div>
+            </div>
+          </div>
+          <div class="gallery-card">
+            <img src="images/texture-peach.jpg" alt="Peach and Ivory Spatula Texture" />
+            <div class="gallery-meta">
+              <div class="gallery-cat">Interior Texture</div>
+              <div class="gallery-name">Peach &amp; Ivory Spatula Texture</div>
+              <div class="gallery-finish">Royale Play Spatula</div>
+            </div>
+          </div>
+          <div class="gallery-card">
+            <img src="images/texture-sandstone.jpg" alt="Sandstone Rust Vertical Texture" />
+            <div class="gallery-meta">
+              <div class="gallery-cat">Exterior Texture</div>
+              <div class="gallery-name">Sandstone Rust Vertical Texture</div>
+              <div class="gallery-finish">Dune &amp; Rust Finish</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="services">
+      <div class="container">
+        <div class="eyebrow">Authorized Application</div>
+        <h2 class="section-title">Painting Services &amp; Trusted Brands</h2>
+        <div class="services-grid">
+          <div class="service-card">
+            <img src="images/interior-living.jpg" alt="Interior Wall Painting" />
+            <div class="service-body">
+              <h3>Interior Wall Painting</h3>
+              <p>2-coat putty leveling, primer sealing &amp; washable luxury emulsions with zero roller marks.</p>
+            </div>
+          </div>
+          <div class="service-card">
+            <img src="images/texture-teal.jpg" alt="Royal Textures & Stencils" />
+            <div class="service-body">
+              <h3>Royal Textures &amp; Stencils</h3>
+              <p>Hand-troweled metallic swirls, marble stucco, floral rollers &amp; custom hall accent walls.</p>
+            </div>
+          </div>
+          <div class="service-card">
+            <img src="images/modern-home.jpg" alt="Exterior & Waterproofing" />
+            <div class="service-body">
+              <h3>Exterior &amp; Waterproofing</h3>
+              <p>Heat &amp; monsoon-resistant coatings plus terrace damp-proofing and crack treatment.</p>
+            </div>
+          </div>
+        </div>
+        <div class="brands-strip">
+          <span class="brand-chip">Asian Paints</span>
+          <span class="brand-chip">Berger Paints</span>
+          <span class="brand-chip">Birla Opus</span>
+          <span class="brand-chip">Kansai Nerolac</span>
+          <span class="brand-chip">Dulux</span>
+          <span class="brand-chip">JSW Paints</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="estimator">
+      <div class="container two-col">
+        <div class="card">
+          <div class="eyebrow">Shade Studio</div>
+          <h2 class="section-title" style="margin-bottom: 14px;">Preview Wall Shades</h2>
+          <div id="wallPreview" class="wall-preview" style="background: #C26A4A; color: #fff;">
+            <span id="swatchCode" style="font-size: 0.78rem; font-weight: 700;">JP-104 · Earthy Warmth</span>
+            <div>
+              <h3 id="swatchName">Terracotta Clay</h3>
+              <div id="swatchFinish" style="font-size: 0.85rem;">Limewash / Matte Emulsion</div>
+            </div>
+          </div>
+          <div class="swatch-row" id="swatchRow"></div>
+          <button class="btn btn-outline" onclick="askSelectedShade()">Ask This Shade on WhatsApp</button>
+        </div>
+
+        <div class="card">
+          <div class="eyebrow">Instant Estimate</div>
+          <h2 class="section-title" style="margin-bottom: 14px;">Paint Budget Calculator</h2>
+          <label for="areaSqFt">Approx. Paintable Wall Area (Sq. Ft.)</label>
+          <input id="areaSqFt" type="number" value="1200" min="100" oninput="updateEstimate()" style="margin-bottom: 12px;" />
+          <label for="tierSelect">Select Paint Tier</label>
+          <select id="tierSelect" onchange="updateEstimate()" style="margin-bottom: 16px;">
+            <option value="14-18">Standard Repaint (₹14–18 / sq.ft)</option>
+            <option value="22-28" selected>Premium Washable Silk (₹22–28 / sq.ft)</option>
+            <option value="32-45">Luxury Royale &amp; Texture (₹32–45 / sq.ft)</option>
+          </select>
+          <div style="background: var(--gold-soft); padding: 14px; border-radius: 14px; margin-bottom: 14px;">
+            <div style="font-size: 0.75rem; font-weight: 700; color: #312104;">ESTIMATED RANGE (MATERIAL + LABOR)</div>
+            <div id="estimateOutput" style="font-size: 1.5rem; font-weight: 700; color: #312104;">₹26,400 – ₹33,600</div>
+          </div>
+          <button class="btn btn-whatsapp" style="width: 100%;" onclick="sendEstimateWhatsApp()">Send Estimate on WhatsApp</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="quote">
+      <div class="container">
+        <div class="card">
+          <div class="eyebrow">Free Site Visit &amp; Quotation</div>
+          <h2 class="section-title" style="margin-bottom: 16px;">Book Your Free Visit in Piduguralla</h2>
+          <form onsubmit="submitQuote(event)" class="form-grid">
+            <div>
+              <label for="qName">Full Name *</label>
+              <input id="qName" type="text" required placeholder="Enter your name" />
+            </div>
+            <div>
+              <label for="qPhone">Mobile Number</label>
+              <input id="qPhone" type="tel" placeholder="10-digit mobile number" />
+            </div>
+            <div>
+              <label for="qLocation">Area / Colony</label>
+              <input id="qLocation" type="text" value="Lenin Nagar, Piduguralla" />
+            </div>
+            <div>
+              <label for="qService">Service Needed</label>
+              <select id="qService">
+                <option>Interior Painting</option>
+                <option>Exterior Painting</option>
+                <option>Royal Texture &amp; Stencils</option>
+                <option>Waterproofing</option>
+                <option>Wood &amp; Metal Polish</option>
+                <option>Full Home Repaint</option>
+              </select>
+            </div>
+            <div>
+              <label for="qBrand">Preferred Brand</label>
+              <select id="qBrand">
+                <option>Asian Paints</option>
+                <option>Berger Paints</option>
+                <option>Birla Opus</option>
+                <option>Best Suggestion on Visit</option>
+              </select>
+            </div>
+            <div>
+              <label for="qSize">Property Type</label>
+              <select id="qSize">
+                <option>2 BHK Home</option>
+                <option>1 BHK / Studio</option>
+                <option>3 BHK / Duplex</option>
+                <option>Independent House</option>
+                <option>Shop / Commercial</option>
+              </select>
+            </div>
+            <div class="full">
+              <label for="qNotes">Notes (Optional)</label>
+              <textarea id="qNotes" rows="2" placeholder="Any specific room, dampness, or texture request"></textarea>
+            </div>
+            <div class="full">
+              <button type="submit" class="btn btn-whatsapp" style="width: 100%;">
+                Send Quote Request on WhatsApp (8179516340)
+              </button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-grid">
+      <div>
+        <strong style="font-size: 1.2rem;">Jakeer Paintings</strong> · We Paint Your Dreams<br />
+        <span style="opacity: 0.85; font-size: 0.9rem;">Lenin Nagar, Piduguralla · 12+ Years · 150+ Houses · 35+ Active Workers</span>
+      </div>
+      <div style="font-size: 0.9rem; text-align: right;">
+        <!-- EDIT: Update Phone & Email below -->
+        <div>WhatsApp / Call: <a href="tel:+918179516340" style="text-decoration: underline;">+91 81795 16340</a></div>
+        <div>Email: <a href="mailto:jakeerpaintings@gmail.com" style="text-decoration: underline;">jakeerpaintings@gmail.com</a></div>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const swatches = [
+      { code: "JP-104", name: "Terracotta Clay", family: "Earthy Warmth", finish: "Limewash / Matte Emulsion", color: "#C26A4A", dark: true },
+      { code: "JP-201", name: "Alabaster Ivory", family: "Classic Neutrals", finish: "Luxury Silk Sheen", color: "#F3EBD9", dark: false },
+      { code: "JP-312", name: "Sage Courtyard", family: "Botanical Calm", finish: "Soft Eggshell Matte", color: "#8DA38D", dark: false },
+      { code: "JP-408", name: "Indigo Velvet", family: "Accent Drama", finish: "Royale Velvet Finish", color: "#2F3E5C", dark: true },
+      { code: "JP-519", name: "Sandstone Ochre", family: "Sunlit Heritage", finish: "Textured Stucco", color: "#D6A85E", dark: false },
+      { code: "JP-602", name: "Heritage Emerald", family: "Architectural Bold", finish: "Rich Satin Emulsion", color: "#234E3F", dark: true }
+    ];
+    let currentSwatch = swatches[0];
+
+    const swatchRow = document.getElementById("swatchRow");
+    swatches.forEach((s, idx) => {
+      const btn = document.createElement("button");
+      btn.type = "button";
+      btn.className = "swatch-btn" + (idx === 0 ? " active" : "");
+      btn.style.background = s.color;
+      btn.title = s.name;
+      btn.onclick = () => {
+        currentSwatch = s;
+        document.querySelectorAll(".swatch-btn").forEach((b, i) => b.classList.toggle("active", i === idx));
+        const preview = document.getElementById("wallPreview");
+        preview.style.background = s.color;
+        preview.style.color = s.dark ? "#fff" : "#1D1B18";
+        document.getElementById("swatchCode").textContent = `${s.code} · ${s.family}`;
+        document.getElementById("swatchName").textContent = s.name;
+        document.getElementById("swatchFinish").textContent = s.finish;
+      };
+      swatchRow.appendChild(btn);
+    });
+
+    function askSelectedShade() {
+      const msg = `Hello Jakeer Paintings (Piduguralla), I liked the ${currentSwatch.name} (${currentSwatch.code} - ${currentSwatch.finish}) shade on your website. Can we check samples during a Free Site Visit?`;
+      window.open(`https://wa.me/918179516340?text=${encodeURIComponent(msg)}`, "_blank");
+    }
+
+    function updateEstimate() {
+      const area = Math.max(100, parseInt(document.getElementById("areaSqFt").value || "0", 10));
+      const [minR, maxR] = document.getElementById("tierSelect").value.split("-").map(Number);
+      const fmt = new Intl.NumberFormat("en-IN");
+      document.getElementById("estimateOutput").textContent = `₹${fmt.format(area * minR)} – ₹${fmt.format(area * maxR)}`;
+    }
+
+    function sendEstimateWhatsApp() {
+      const area = document.getElementById("areaSqFt").value || "1200";
+      const tier = document.getElementById("tierSelect").selectedOptions[0].text;
+      const range = document.getElementById("estimateOutput").textContent;
+      const msg = `Hello Jakeer Paintings, I used your website calculator:\nArea: ${area} sq. ft.\nTier: ${tier}\nRange: ${range}\nPlease schedule a Free Site Visit & Exact Quotation.`;
+      window.open(`https://wa.me/918179516340?text=${encodeURIComponent(msg)}`, "_blank");
+    }
+
+    function submitQuote(e) {
+      e.preventDefault();
+      const name = document.getElementById("qName").value.trim();
+      const phone = document.getElementById("qPhone").value.trim();
+      const loc = document.getElementById("qLocation").value.trim();
+      const service = document.getElementById("qService").value;
+      const brand = document.getElementById("qBrand").value;
+      const size = document.getElementById("qSize").value;
+      const notes = document.getElementById("qNotes").value.trim();
+      const msg = [
+        "Hello *Jakeer Paintings*,",
+        "I would like to book a *Free Site Visit & Quotation*.",
+        "",
+        `*Name:* ${name}`,
+        phone ? `*Phone:* ${phone}` : null,
+        `*Location:* ${loc}`,
+        `*Service:* ${service}`,
+        `*Brand:* ${brand}`,
+        `*Property:* ${size}`,
+        notes ? `*Notes:* ${notes}` : null
+      ].filter(Boolean).join("\n");
+      window.open(`https://wa.me/918179516340?text=${encodeURIComponent(msg)}`, "_blank");
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">Jakeer Paintings</string>
+    <string name="tagline_short">12+ Years · 150+ Houses Completed</string>
+    <string name="location_short">Lenin Nagar, Piduguralla</string>
+    <string name="offer_badge">Free Site Visit &amp; Quotation</string>
+    <string name="nav_home">Studio</string>
+    <string name="nav_services">Services</string>
+    <string name="nav_quote">Free Quote</string>
+    <string name="nav_contact">Contact</string>
+</resources>
